@@ -8,6 +8,7 @@ import { isValidEmail, navigate, showFieldErrors, showToast, escapeHTML } from '
 import { icons } from '../icons.js';
 import { renderView } from '../views.js';
 
+
 class LoginView extends HTMLElement {
     connectedCallback() {
         this.innerHTML = renderView('login');

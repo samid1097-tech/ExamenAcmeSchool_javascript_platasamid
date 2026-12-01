@@ -6,7 +6,7 @@
 
 const KEYS = {
     USERS: 'acme_usuarios',
-    OLD_STUDENTS: 'acme_estudiantes', // Versión anterior: estudiantes en una lista aparte
+    OLD_STUDENTS: 'acme_estudiantes', 
 
     GROUPS: 'acme_grupos',
     EXAMS: 'acme_examenes',
